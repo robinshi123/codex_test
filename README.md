@@ -5,6 +5,32 @@ This project is now a **web app** to track time usage with:
 - **activity**
 - **duration** (minutes)
 
+## Environment setup
+
+### 1) Create a virtual environment
+
+```bash
+python -m venv .venv
+```
+
+### 2) Activate the virtual environment
+
+**macOS / Linux**
+
+```bash
+source .venv/bin/activate
+```
+
+**Windows (PowerShell)**
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+### 3) Install dependencies
+
+This app uses only Python standard library modules, so no extra package installation is required.
+
 ## Run
 
 ```bash
